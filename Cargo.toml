@@ -47,6 +47,10 @@ path = "2019/day22/rust.rs"
 name = "2023day1"
 path = "2023/day1/rust.rs"
 
+[[bin]]
+name = "2026day1"
+path = "2026/day1/rust.rs"
+
 [dependencies]
 chrono = "0.4.43"
 im = "15.1.0"
